@@ -6,6 +6,8 @@
 4. [Delayering](#delayering)
 5. [Annotation](#annotation)
 6. [Schematization](#schematization)
+7. [Understanding](#understanding)
+8. [Links](#links)
 
 ___
 ## Decapsulation
@@ -106,3 +108,16 @@ In other IC processes, diffused resistors can also be formed by an n-doped diffu
 
 ___
 ## Schematization
+
+___
+## Understanding
+
+___
+## Links
+
+[Siliconpr0n Wiki](https://siliconpr0n.org/wiki/doku.php?id=start)  
+[Experiment: IC-Entkapselung mit Kolophonium (German)](https://archive.ph/kQv45) (link to archive.today)  
+[Decapping, Optics, Delayering in German](https://www.richis-lab.de/Howto.htm)  
+[IC Reverse Engineering](https://revspace.nl/IC_Reverse_Engineering)  
+[Home IC Decapping](https://hackaday.io/project/165521-home-ic-decapping)  
+[The Layman's Guide to IC Reverse Engineering](https://siliconzoo.org/tutorial.html)
