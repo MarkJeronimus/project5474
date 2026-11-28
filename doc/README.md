@@ -116,6 +116,7 @@ ___
 ## Links
 
 [Siliconpr0n Wiki](https://siliconpr0n.org/wiki/doku.php?id=start)  
+[EEVBlog thread on decapping](https://www.eevblog.com/forum/projects/decapping-and-chip-documentation-howto/)  
 [Experiment: IC-Entkapselung mit Kolophonium (German)](https://archive.ph/kQv45) (link to archive.today)  
 [Decapping, Optics, Delayering in German](https://www.richis-lab.de/Howto.htm)  
 [IC Reverse Engineering](https://revspace.nl/IC_Reverse_Engineering)  
