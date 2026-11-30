@@ -77,19 +77,19 @@ When trying to understand Robert's traces, it took me a while to realize that mo
 
 Here's both of them captured in the same image (from 5406 TI 8615):
 
-<img src="BJT-1.png" width=256> &nbsp;&nbsp; <img src="BJT-2.png" width=256> &nbsp;&nbsp; <img src="BJT-3.png" width=256>
+<img src="img/BJT-1.png" width=256> &nbsp;&nbsp; <img src="img/BJT-2.png" width=256> &nbsp;&nbsp; <img src="img/BJT-3.png" width=256>
 
 Red is an N region and corresponds to the collector. Blue is a P region and corresponds to the base of the transistor. Green is an N region and corresponds to the emitter.
 
 Here's a cross-section:
 
-<img src="npn-bjt-cross-section.png" width=256>
+<img src="img/npn-bjt-cross-section.png" width=256>
 
 Baruch did not specifically draw the n+ region under the collector, but if you look closely, it's there in the original image.
 
 An example of my 5420 NS 8830 annotation:
 
-<img src="BJT4-1.png" width=256> &nbsp;&nbsp; <img src="BJT4-2.png" width=256> &nbsp;&nbsp; <img src="BJT4-3.png" width=256>
+<img src="img/BJT4-1.png" width=256> &nbsp;&nbsp; <img src="img/BJT4-2.png" width=256> &nbsp;&nbsp; <img src="img/BJT4-3.png" width=256>
 
 Maroon (dark red) is the n-well, bright red is the n+ collector region. Blue is the p-well, which is the base of the transistor, and green are four n+ emitter regions.
 
@@ -100,7 +100,7 @@ Diodes are not necessarily a full transistor with base and collector tied togeth
 In the 5420 die, resistors are formed as p-type diffusions inside an n-type region (epitaxial island).
 For clarity, they are drawn in brown here, though physically they use the exact same lightly p-doped diffusion layer as the NPN transistor bases.
 
-<img src="Resistors.png" width=256>
+<img src="img/Resistors.png" width=256>
 
 In other IC processes, diffused resistors can also be formed by an n-doped diffusion inside a p-well or directly within a p-type substrate.
 
