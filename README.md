@@ -32,6 +32,7 @@ Recent additions:
 * [new pinout diagrams](devices/pinout)
 * [7405 TI 7130 annotation plus schematic](devices/05.md)
 * [5420 NS 8830 annotation plus schematic](devices/20.md)
+* [5445 TI 0404 annotation plus schematic](devices/45.md)
 
 ## Devices
 
