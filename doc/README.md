@@ -44,11 +44,12 @@ Budget "1000x" digital microscopes on Amazon and AliExpress will not suffice. Th
 and curved view where the edges are blurry, which ruins stitching. They might work for a quick overview, not detailed inspection.
 
 Plan:
+* Olympus E-420 Four-Thirds camera, flange distance is 38.67 mm
 * 10x 0.25 NA or 20x 0.40 NA 160/0 metallurgic objective with a standard RMS thread (20.32mm), avoid 160/0.17
 * RMS-to-M42 adapter (~5mm)
 * M42 Extension tubes, standard 3-ring set plus 50mm extension tube (~105-110mm)
 * M42 to Four-Thirds (4/3) adapter (**not** micro four-thirds)
-* Vertical stand for camera (Olympus E-420 body)
+* Vertical stand for camera
 * XY-Z micrometer stage
 * Maybe DIY coaxial beam splitter and LED flashlight
 
